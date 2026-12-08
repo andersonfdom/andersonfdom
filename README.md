@@ -18,6 +18,10 @@ Based in Londrina, Brazil. Open to remote backend engineering roles, including t
 - **Data and delivery** — SQL, PostgreSQL, Oracle, SQL Server, AWS, Docker, Kubernetes, GitHub Actions and Jenkins.
 - **Testing and observability** — JUnit, Mockito, integration testing, Dynatrace and root-cause analysis.
 
+## Java and Spring Boot portfolio
+
+- **[Logistics Operations API](https://github.com/andersonfdom/logistics-operations-api)** — Java 21 and Spring Boot REST API for delivery tracking and operational incident management, with explicit status transitions, bean validation, RFC 9457-style `ProblemDetail` errors, Actuator health checks, Docker packaging, and 7 automated tests. This portfolio version uses in-memory storage and sample operational concepts, not real company data.
+
 ## Python and applied AI
 
 My current learning focus is data analysis and machine learning in Python. Two published portfolio projects draw on problems I know from logistics and production support:
