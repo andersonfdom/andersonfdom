@@ -20,12 +20,10 @@ Based in Londrina, Brazil. Open to remote backend engineering roles, including t
 
 ## Python and applied AI
 
-My current learning focus is data analysis and machine learning in Python. Two planned portfolio projects draw on problems I know from logistics and production support.
+My current learning focus is data analysis and machine learning in Python. Two published portfolio projects draw on problems I know from logistics and production support:
 
-| Project | Question I want to answer | Planned approach |
-| --- | --- | --- |
-| Delivery delay prediction | If an operations team can review 10% of shipments at dispatch, how many late deliveries can it identify? | Explore delivery data with pandas and SQL. Compare a historical delay rule with a scikit-learn model on a later time period, then serve predictions through FastAPI. |
-| Enterprise RAG Platform | Can a support engineer find the right runbook passage for an incident? | Compare keyword search with neural embeddings on a fixed set of questions. Measure retrieval accuracy before adding generated answers with citations. |
+- **[Delivery Delay Prediction](https://github.com/andersonfdom/delivery-delay-prediction)** — Predicts late deliveries with reproducible synthetic data, temporal validation, scikit-learn/pandas and a FastAPI service. On the synthetic test set, the model reached ROC-AUC 0.8395; 6 automated tests pass. These metrics do not represent a real operation.
+- **[Enterprise RAG Platform](https://github.com/andersonfdom/enterprise-rag-platform)** — Searches sample corporate runbooks to support incident investigation, comparing BM25-style keyword search with a hybrid TF-IDF approach and returning extractive answers with citations through FastAPI. On the small fixed evaluation set, hybrid TF-IDF reached Hit@1 1.0000; 8 automated tests pass. This is not a neural-embedding or full corporate RAG pipeline.
 
 ## Education
 
@@ -33,4 +31,4 @@ Postgraduate specializations in Applied Artificial Intelligence and Software Eng
 
 ## Em português
 
-Sou engenheiro de software sênior com mais de 12 anos de experiência. Trabalho com Java, Spring Boot e integração de sistemas. Em logística, reduzi de 8 para 2 segundos o carregamento de páginas críticas. Hoje estudo análise de dados e machine learning com Python para aplicar essa experiência a problemas de previsão de atrasos e investigação de incidentes.
+Sou engenheiro de software sênior com mais de 12 anos de experiência. Trabalho com Java, Spring Boot e integração de sistemas. Em logística, reduzi de 8 para 2 segundos o carregamento de páginas críticas. Hoje estudo análise de dados e machine learning com Python, com dois projetos de portfólio publicados sobre previsão de atrasos em entregas e busca inteligente em runbooks.
