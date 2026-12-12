@@ -16,6 +16,7 @@ Based in Londrina, Brazil. Open to remote backend engineering roles across Brazi
 
 ## Featured projects
 
+- **[Logistics Ops AI Agent](https://github.com/andersonfdom/logistics-ops-ai-agent)** — FastAPI agent for logistics operations that unifies RAG, a transparent agent loop and automation: it checks delivery risk, retrieves the right runbook with citations, proposes an action plan and drafts the incident. Hybrid TF-IDF retrieval, 15 automated tests, Hit@1 1.0 and Recall@3 1.0 on 8 fixed questions. Deterministic/extractive by default, with an optional OpenAI-compatible LLM via environment variables only; the risk scorer is a transparent heuristic, not a copy of the ML model.
 - **[Logistics Operations API](https://github.com/andersonfdom/logistics-operations-api)** — Java 21 and Spring Boot REST API for delivery tracking and operational incident management, with explicit status transitions, bean validation, RFC 9457-style `ProblemDetail` errors, Actuator health checks, Docker packaging, and 7 automated tests. This portfolio version uses in-memory storage and sample operational concepts, not real company data.
 - **[Enterprise RAG Platform](https://github.com/andersonfdom/enterprise-rag-platform)** — FastAPI service that searches sample corporate runbooks to support incident investigation, comparing BM25-style keyword search with a hybrid TF-IDF approach and returning extractive answers with citations. On the small fixed evaluation set, hybrid TF-IDF reached Hit@1 1.0000. This project does not use neural embeddings or an LLM.
 - **[Delivery Delay Prediction](https://github.com/andersonfdom/delivery-delay-prediction)** — Machine learning project that predicts whether a delivery will arrive more than 15 minutes late, with reproducible synthetic data (4,000 deliveries), temporal validation, scikit-learn, and a FastAPI service. On the synthetic test set, the model reached ROC-AUC 0.8395. These metrics do not represent a real operation.
@@ -27,7 +28,7 @@ Based in Londrina, Brazil. Open to remote backend engineering roles across Brazi
 - **Cloud and delivery** — AWS, Amazon ECS, Docker, Kubernetes, GitHub Actions, Jenkins, CI/CD, JFrog.
 - **Data** — SQL, PostgreSQL, Oracle, SQL Server, MySQL.
 - **Quality and observability** — JUnit, Mockito, integration testing, Sonar Quality Gate, Checkmarx, Dynatrace, ServiceNow, and root-cause analysis.
-- **Applied AI** — GitHub Copilot in daily development, plus Python portfolio projects in retrieval (RAG) and machine learning.
+- **Applied AI** — GitHub Copilot in daily development, plus Python portfolio projects in retrieval (RAG), AI agents and machine learning.
 
 ## Education and certification
 
