@@ -2,46 +2,47 @@
 
 **Engenheiro de Software Sênior | Java, Spring Boot, Kafka e AWS | IA aplicada a operações**
 
-Senior Software Engineer with 12+ years building and modernizing enterprise software in oil and gas, finance, taxation, and logistics. I design REST APIs, trace failures across distributed services, and improve the performance of applications people use every day — and I apply AI where it makes operations faster and more reliable.
+Londrina – PR · Remoto para todo o Brasil · Híbrido em Londrina e região
 
-Based in Londrina, Brazil. Open to remote backend engineering roles across Brazil, including teams integrating AI into existing products. [Website](https://andersondom.com) · [LinkedIn](https://www.linkedin.com/in/anderson-dom)
+[LinkedIn](https://www.linkedin.com/in/anderson-dom) · [Site](https://andersondom.com) · anderson.ferdomingos@gmail.com
 
-## Results in focus
+## Resumo profissional
 
-| Result | Where |
-| --- | --- |
-| ~30% fewer critical incidents, through failure investigation with Dynatrace and ServiceNow | Hitss Brasil |
-| Critical page load time from 8 seconds to 2 seconds (~75% faster) | Trucks Control |
-| Processing time from 4 hours to 15 minutes (~94% faster) | IRTRADE Assessoria Tributária |
+Engenheiro de Software Sênior com mais de 12 anos modernizando sistemas críticos em óleo e gás, financeiro, tributário e logística. Especialidade em Java, Spring Boot, microsserviços, Apache Kafka, AWS e Kubernetes, com full stack C#/.NET, Angular e React e pós-graduação em Inteligência Artificial na Prática (2024). Entreguei redução de aproximadamente 30% dos incidentes críticos, 75% no carregamento de páginas e 94% no processamento tributário.
 
-## Featured projects
+## Experiência profissional
 
-- **[Logistics Ops AI Agent](https://github.com/andersonfdom/logistics-ops-ai-agent)** — FastAPI agent for logistics operations that unifies RAG, a transparent agent loop and automation: it checks delivery risk, retrieves the right runbook with citations, proposes an action plan and drafts the incident. Hybrid TF-IDF retrieval, 15 automated tests, Hit@1 1.0 and Recall@3 1.0 on 8 fixed questions. Deterministic/extractive by default, with an optional OpenAI-compatible LLM via environment variables only; the risk scorer is a transparent heuristic, not a copy of the ML model.
-- **[Logistics Operations API](https://github.com/andersonfdom/logistics-operations-api)** — Java 21 and Spring Boot REST API for delivery tracking and operational incident management, with explicit status transitions, bean validation, RFC 9457-style `ProblemDetail` errors, Actuator health checks, Docker packaging, and 7 automated tests. This portfolio version uses in-memory storage and sample operational concepts, not real company data.
-- **[Enterprise RAG Platform](https://github.com/andersonfdom/enterprise-rag-platform)** — FastAPI service that searches sample corporate runbooks to support incident investigation, comparing BM25-style keyword search with a hybrid TF-IDF approach and returning extractive answers with citations. On the small fixed evaluation set, hybrid TF-IDF reached Hit@1 1.0000. This project does not use neural embeddings or an LLM.
-- **[Delivery Delay Prediction](https://github.com/andersonfdom/delivery-delay-prediction)** — Machine learning project that predicts whether a delivery will arrive more than 15 minutes late, with reproducible synthetic data (4,000 deliveries), temporal validation, scikit-learn, and a FastAPI service. On the synthetic test set, the model reached ROC-AUC 0.8395. These metrics do not represent a real operation.
+- **Hitss Brasil — Analista Desenvolvedor Web IV (04/2025 – atual · Óleo e gás):** reduzi em aproximadamente 30% os incidentes críticos investigando falhas e analisando causa raiz com Dynatrace e ServiceNow; desenvolvi e modernizei sistemas com Java, Spring Boot, APIs REST, microsserviços e Apache Kafka, integrando Oracle e AWS (ECS e Kubernetes); implementei testes com JUnit e Mockito e validações com Sonar Quality Gate e Checkmarx, com CI/CD em GitHub Actions, Docker e JFrog.
+- **EY — Especialista II em Desenvolvimento de Soluções de TI (05/2023 – 04/2025 · Óleo e gás):** modernizei aplicações com Java, Java EE, Spring Boot e APIs REST, evoluindo sistemas legados em WebLogic e Tomcat; otimizei consultas e integrações com Oracle e PostgreSQL e automatizei builds, testes e implantações com Jenkins e GitHub Actions.
+- **Sinqia — Desenvolvedor Sênior (03/2022 – 05/2023 · Financeiro):** migrei sistemas financeiros de VB6 para ASP.NET Core e Angular, preservando regras de negócio críticas; desenvolvi e sustentei aplicações Java, com testes automatizados e automação de entregas com Jenkins.
+- **Tata Consultancy Services — Analista Desenvolvedor Sênior (12/2021 – 03/2022):** sustentei sistemas com C#, ASP.NET Core, AngularJS e SQL Server, corrigindo incidentes e documentando as soluções técnicas.
+- **Trucks Control — Analista Programador Web Pleno (09/2020 – 12/2021 · Logística):** reduzi em aproximadamente 75% o tempo de carregamento de páginas críticas (de 8 para 2 segundos) otimizando plataforma logística com C#, ASP.NET, Angular e SQL Server.
+- **IRTRADE Assessoria Tributária — Desenvolvedor Pleno (01/2020 – 09/2020 · Tributário):** reduzi em aproximadamente 94% o tempo de processamento (de 4 horas para 15 minutos) modernizando sistemas tributários com C#, ASP.NET, Angular e PostgreSQL.
 
-## What I do best
+Experiências anteriores: Medsafe Solution (2018–2020), Exactus Software (2014–2018) e, de 2007 a 2014, desenvolvimento, migração de VB6 para Java e suporte.
 
-- **Backend and integration** — Java, Spring Boot, Spring MVC, REST APIs, microservices, Apache Kafka, C# and ASP.NET Core.
-- **Modernizing legacy systems** — Migrating VB6 and legacy Java functionality to ASP.NET Core, Java, and Angular while preserving critical business rules, in finance, taxation, and oil and gas.
-- **Cloud and delivery** — AWS, Amazon ECS, Docker, Kubernetes, GitHub Actions, Jenkins, CI/CD, JFrog.
-- **Data** — SQL, PostgreSQL, Oracle, SQL Server, MySQL.
-- **Quality and observability** — JUnit, Mockito, integration testing, Sonar Quality Gate, Checkmarx, Dynatrace, ServiceNow, and root-cause analysis.
-- **Applied AI** — GitHub Copilot in daily development, plus Python portfolio projects in retrieval (RAG), AI agents and machine learning.
+## Projetos
 
-## Education and certification
+- **[logistics-ops-ai-agent](https://github.com/andersonfdom/logistics-ops-ai-agent)** — Agente de IA para operações logísticas (Python / FastAPI). Desenvolvi agente que verifica risco de entrega, busca o runbook com RAG e citações das fontes, propõe plano de ação e automatiza o rascunho de incidente. Busca híbrida TF-IDF, 15 testes automatizados, Hit@1 1,00 e Recall@3 1,00 em 8 perguntas fixas. Modo determinístico/extrativo por padrão, com LLM opcional via variáveis de ambiente; o scorer de risco é heurístico e transparente, não uma cópia do modelo de ML.
+- **[logistics-operations-api](https://github.com/andersonfdom/logistics-operations-api)** — API de operações logísticas (Java 21 / Spring Boot). Desenvolvi API para entregas e incidentes com Java 21, Spring Boot, Docker e testes automatizados, como base de backend moderno pronta para evolução com banco de dados, mensageria e autenticação. Esta versão de portfólio usa armazenamento em memória e dados de exemplo, não dados reais de empresa.
+- **[enterprise-rag-platform](https://github.com/andersonfdom/enterprise-rag-platform)** — RAG para runbooks operacionais (Python / FastAPI). Construí plataforma de Retrieval-Augmented Generation (RAG) com busca híbrida BM25 + TF-IDF, citações das fontes e API com FastAPI; avaliação fixa com Hit@1 1,0. Não usa embeddings neurais nem LLM.
+- **[delivery-delay-prediction](https://github.com/andersonfdom/delivery-delay-prediction)** — Machine Learning para previsão de atraso (Python / FastAPI). Desenvolvi modelo com scikit-learn para prever atraso de entregas, com ROC-AUC 0,8395, servido por API com FastAPI. Dados sintéticos e validação temporal; a métrica não representa uma operação real.
 
-- Postgraduate specialization in Applied Artificial Intelligence — Faculdade Metropolitana, 2024.
-- Postgraduate specialization in Software Engineering with UML — UniFil, 2015.
-- Technologist in Systems Analysis and Development — UNOPAR, 2011.
-- Technician in Industrial Informatics — Ipolon, 2007.
-- **Professional Agile Coach Accredited Certified (PACC)** — AIB Institute, issued 16/03/2025, ID PACC-A-2025.1284, score 92%.
+## Habilidades
 
-## Languages
+- **Backend e arquitetura:** Java 17/21, Java EE, Spring Boot, Spring MVC, APIs REST, microsserviços, Apache Kafka, C#, .NET, ASP.NET Core, Python e FastAPI (projetos públicos neste GitHub); modernização de legados (JSF, JSP, Struts, VB6 e COBOL).
+- **Cloud e DevOps:** AWS (ECS, EKS, S3, SQS e SNS), Kubernetes, Docker, CI/CD, GitHub Actions, Jenkins e JFrog.
+- **Frontend:** React, Angular, AngularJS, TypeScript e JavaScript.
+- **Bancos de dados:** Oracle, PostgreSQL, SQL Server e MySQL.
+- **Qualidade e observabilidade:** JUnit, Mockito, testes unitários e de integração, Sonar Quality Gate, Checkmarx, Dynatrace, ServiceNow, análise de causa raiz e metodologias ágeis.
+- **IA aplicada:** RAG, agentes de IA, Machine Learning, scikit-learn, automação com IA e GitHub Copilot.
 
-Portuguese: native · English: professional level
+## Formação e idiomas
 
-## Em português
+- Pós-graduação em Inteligência Artificial na Prática — Faculdade Metropolitana, 2024.
+- Pós-graduação em Engenharia de Software com UML — UniFil, 2015.
+- Tecnólogo em Análise e Desenvolvimento de Sistemas — UNOPAR, 2011.
+- Técnico em Informática Industrial — Ipolon, 2007.
+- **Certificação:** Professional Agile Coach Accredited Certified (PACC) — AIB Institute, 2025 (ID PACC-A-2025.1284, aproveitamento de 92%).
 
-Sou engenheiro de software sênior com mais de 12 anos de experiência. Trabalho com Java, Spring Boot, Kafka, AWS e integração de sistemas, modernizando sistemas corporativos em óleo e gás, financeiro, tributário e logística. Em produção, contribuí para reduzir incidentes críticos em cerca de 30%; em logística, reduzi o carregamento de páginas críticas de 8 para 2 segundos; e em sistemas tributários, reduzi o tempo de processamento de 4 horas para 15 minutos. Hoje aplico IA ao meu trabalho — com GitHub Copilot no dia a dia e projetos de portfólio em busca inteligente em runbooks (RAG) e previsão de atrasos em entregas.
+**Idiomas:** Português: nativo · Inglês: nível profissional
