@@ -4,7 +4,24 @@
 
 Londrina – PR · Remoto para todo o Brasil · Híbrido em Londrina e região
 
-[LinkedIn](https://www.linkedin.com/in/anderson-dom) · [Site](https://andersondom.com) · anderson.ferdomingos@gmail.com
+[LinkedIn](https://www.linkedin.com/in/anderson-dom) · [Site](https://andersondom.com)
+
+## What recruiters will find here
+
+Senior Software Engineer with 12+ years in critical systems, now showing applied AI through public, tested projects — not claims without proof.
+
+| Proof point | Project | What it demonstrates |
+|---|---|---|
+| Java backend | [logistics-operations-api](https://github.com/andersonfdom/logistics-operations-api) | Java 21, Spring Boot, REST API design, validation, tests, Docker |
+| AI agent + RAG | [logistics-ops-ai-agent](https://github.com/andersonfdom/logistics-ops-ai-agent) | Python/FastAPI, RAG with citations, agent trace, automation rules, evaluation |
+| Enterprise RAG retrieval | [enterprise-rag-platform](https://github.com/andersonfdom/enterprise-rag-platform) | BM25 + hybrid TF-IDF, cited excerpts, fixed-question evaluation |
+| Machine Learning | [delivery-delay-prediction](https://github.com/andersonfdom/delivery-delay-prediction) | scikit-learn, temporal validation, ROC-AUC 0.8395 on synthetic data, FastAPI |
+
+**Important scope note:** Python, FastAPI, RAG and Machine Learning are proven here as public portfolio projects. My employment experience is senior backend/full-stack engineering in critical sectors, including a current allocation in a project for a company in the oil and gas sector.
+
+### Como apresento em entrevista técnica
+
+> Sou engenheiro de software sênior, com mais de 12 anos em sistemas críticos e base forte em Java, Spring Boot, APIs, microsserviços, Kafka, AWS e Kubernetes. Neste GitHub, mostro essa base em uma API logística Java e avanço para IA aplicada com Python/FastAPI: agente RAG com citações, plataforma de recuperação para runbooks e predição de atraso com Machine Learning. Meu foco é transformar processo manual e sistema isolado em solução mensurável, com teste, fonte e próximo passo claro.
 
 ## Resumo profissional
 
